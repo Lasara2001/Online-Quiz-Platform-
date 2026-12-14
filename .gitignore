@@ -1,2 +1,5 @@
-config.bat
 node_modules
+dist
+*.log
+.vite
+config.bat
